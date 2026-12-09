@@ -6,19 +6,114 @@
         <title>
             My portfolio
         </title>
+        <link rel="stylesheet" href="css/style.css">
+        <script src="js/script.js" defer></script>
     </head>
     <body>
        <header>
         <nav>
             <h1>My Portfolio</h1>
-            <a ref="#about">About</a>
-            <a ref="#education">Education</a>
-            <a ref="#skills">Skills</a>
-            <a ref="#projects">Projects</a>
-            <a ref="#contact">Contact</a>
-            <form><button id="themebtn">Dark</button></form>
-            <script> console.log("internal script running");</script>
+            <a href="#about">About</a>
+            <a href="#education">Education</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+            <button id="themebtn">Dark</button>
         </nav>
        </header>
+       <main>
+        <section id="home" class="home">
+            <div class="home-content">
+                <p id="greeting">Hello!</p>
+                <h1>Hi,I'm Teja</h1>
+                <h3>student</h3>
+                <p>welcome to my portfolio website</p>
+                <a href="#contact" class="btn">Contact Me</a>
+            </div>
+        </section>
+        <section id="about">
+            <h2>About Me</h2>
+            <p>Hello!Myself Tejaswini.I am a student interested in technology,programming and web development.I enjoy learning new skills and improving my knowledge through hands-on experience.</p>
+            <h3>My interests</h3>
+            <ul>
+                <li>Web Development</li>
+                <li>Programming</li>
+                <li>Technology</li>
+            </ul>
+            <h3>My Goals</h3>
+            <ol>
+                <li>Learn new programming languages</li>
+                <li>Build more complex web applications</li>
+                <li>Contribute to open-source projects</li>
+            </ol>
+        </section>
+        <section id="education">
+            <h2>My Education</h2>
+            <table>
+                <caption>Educational Qualifications</caption>
+                <thead>
+                    <tr>
+                        <th>Qualification</th>
+                        <th>Institution</th>
+                        <th>Year</th>
+                        <th>Percentage</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>B.Tech</td>
+                        <td>IIIT Nuzvid</td>
+                        <td>2025-2029</td>
+                        <td>--</td>
+                    </tr>
+                    <tr>
+                        <td>Intermediate</td>
+                        <td>IIIT Nuzvid</td>
+                        <td>2023-2025</td>
+                        <td>96%</td>
+                    </tr>
+                    <tr>
+                        <td>SSC</td>
+                        <td>NTRMCH School</td>
+                        <td>2023</td>
+                        <td>98%</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        <section id="skills">
+            <h2>My skills</h2>
+            <div id="skills-list"></div>
+        </section>
+        <section id="projects">
+            <h2>My Projects</h2>
+            <div id="projects-list" class="projects-container"></div>
+        </section>
+        <section id="contact">
+            <h2>Contact Me</h2>
+            <form id="contactform">
+                <label for="name">Your Name:</label>
+                <input type="text" id="name" placeholder="Enter your name">
+                <label for="email"> Your Email:</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email">
+                <label for="message">Your Message:</label>
+                <textarea id="message" name="message" placeholder="Enter your message"></textarea>
+                <p id="error" aria-live="polite"></p>
+                <button type="submit">Submit</button>
+            </form>
+            <div class="social links">
+                <h3>Connect with me</h3>
+                <a href="https://github.com/" target="_blank" rel="noopener">Github</a>
+                <a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+                <a href="mailto:tejaswinikottakota05@gmail.com">Email me</a>
+            </div>
+            <h3>Location</h3>
+            <p>Srikakulam,Andhra Pradesh,India</p>
+        </section>
+        </main>
+        <footer>
+            <p>Copyright &copy;<span id="year"></span>Tejaswini.All Rights Reserved.</p>
+            <button id="topbtn">Back to Top</button>
+        </footer>
     </body>
 </html>
